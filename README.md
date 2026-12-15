@@ -6,7 +6,7 @@
 * 🌍  I'm based in Indonesia
 * 🖥️  See my profile at [famspace.dev](https://famspace.vercel.app)
 * ✉️  You can contact me at [techfam.net@gmail.com](mailto:techfam.net@gmail.com)
-* 📖  I'm currently learning Cloud and Web Development (Fullstack)
+* 📖  I'm currently learning Cloud and AI/ML
 * 🏫  I'm a student at [SMK Telkom Malang](https://smktelkom-mlg.sch.id)
 
 ---
